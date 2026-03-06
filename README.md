@@ -1,4 +1,4 @@
-# Linktree PRT
+# Linktree
 
 Bem-vindo ao Linktree PRT, um projeto desenvolvido por Gabriel Lima para centralizar e destacar links importantes de portfólio, redes sociais e contato profissional.
 
